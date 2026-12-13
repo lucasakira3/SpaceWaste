@@ -1,7 +1,7 @@
 # Compilados Java
 java/out/
 
-# Configurações locais do Claude Code
+# Configurações locais de ferramentas
 .claude/
 
 # IDE
